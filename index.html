@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Başarı Pen | Adana Kapı ve Pencere Sistemleri</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --ana-renk: #1B263B;
+            --ikinci-renk: #415A77;
+            --vurgu: #25D366; /* WhatsApp Yeşili */
+            --beyaz: #ffffff;
+        }
+
+        body { font-family: 'Montserrat', sans-serif; margin: 0; padding: 0; color: #333; scroll-behavior: smooth; }
+        
+        nav { background: var(--ana-renk); padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        .logo { color: var(--beyaz); font-weight: 700; font-size: 22px; text-decoration: none; letter-spacing: 1px; }
+        .nav-links a { color: var(--beyaz); text-decoration: none; margin-left: 20px; font-size: 14px; transition: 0.3s; font-weight: 400; }
+        .nav-links a:hover { color: var(--vurgu); }
+
+        .hero { height: 70vh; background: linear-gradient(rgba(27, 38, 59, 0.75)), url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80'); background-size: cover; background-position: center; display: flex; flex-direction: column; justify-content: center; align-items: center; color: var(--beyaz); text-align: center; padding: 0 20px; }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; text-transform: uppercase; }
+        .hero p { font-size: 1.2rem; max-width: 600px; opacity: 0.9; }
+
+        .container { padding: 80px 5%; max-width: 1200px; margin: auto; }
+        .section-title { text-align: center; margin-bottom: 50px; font-size: 2.2rem; color: var(--ana-renk); position: relative; padding-bottom: 15px; }
+        .section-title::after { content: ''; width: 60px; height: 3px; background: var(--ikinci-renk); position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { border-radius: 12px; overflow: hidden; transition: 0.3s; background: #fff; box-shadow: 0 5px 15px rgba(0,0,0,0.05); border: 1px solid #eee; }
+        .card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .card img { width: 100%; height: 230px; object-fit: cover; }
+        .card-body { padding: 25px; }
+        .card-body h3 { margin: 0 0 10px 0; color: var(--ana-renk); }
+
+        /* WhatsApp Butonları */
+        .whatsapp-float { position: fixed; width: 60px; height: 60px; bottom: 30px; right: 30px; background-color: #25d366; color: #FFF; border-radius: 50px; text-align: center; font-size: 30px; box-shadow: 2px 2px 10px rgba(0,0,0,0.2); z-index: 10000; display: flex; align-items: center; justify-content: center; text-decoration: none; animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.1); } 100% { transform: scale(1); } }
+        
+        .cta-btn { background: var(--vurgu); color: white; padding: 15px 35px; text-decoration: none; border-radius: 50px; font-weight: bold; display: inline-flex; align-items: center; gap: 10px; transition: 0.3s; }
+        .cta-btn:hover { background: #1ebd59; transform: scale(1.05); }
+
+        footer { background: #0D1B2A; color: var(--beyaz); padding: 60px 5% 20px 5%; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; }
+        .footer-item h3 { border-left: 3px solid var(--vurgu); padding-left: 15px; margin-bottom: 20px; font-size: 1.2rem; }
+        .footer-item p { color: #a1a1a1; line-height: 1.6; font-size: 0.95rem; }
+        
+        @media (max-width: 768px) { .hero h1 { font-size: 2.2rem; } .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/905330700092" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <nav>
+        <a href="#" class="logo">BAŞARI PEN</a>
+        <div class="nav-links">
+            <a href="#hizmetler">Hizmetler</a>
+            <a href="#showroom">Showroom</a>
+            <a href="#iletisim">İletişim</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Başarı Pen & Yapı</h1>
+        <p>Adana Seyhan'da güvenilir kapı, pencere ve cam balkon çözümleri.</p>
+        <br>
+        <a href="https://wa.me/905330700092" class="cta-btn" target="_blank">
+            <i class="fab fa-whatsapp"></i> Fiyat Almak İçin Yazın
+        </a>
+    </header>
+
+    <section class="container" id="hizmetler">
+        <h2 class="section-title">Neler Yapıyoruz?</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1505330622279-bf7d7fc918f4?auto=format&fit=crop&w=500&q=80">
+                <div class="card-body">
+                    <h3>PVC Pencere & Kapı</h3>
+                    <p>Yüksek yalıtımlı PVC doğrama sistemleri ile enerji tasarrufu sağlayın.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516455590571-18256e5bb9ff?auto=format&fit=crop&w=500&q=80">
+                <div class="card-body">
+                    <h3>Çelik Kapı</h3>
+                    <p>Maksimum güvenlik ve modern tasarımın birleştiği çelik kapı modelleri.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1544207617-073bb430ffdd?auto=format&fit=crop&w=500&q=80">
+                <div class="card-body">
+                    <h3>Cam Balkon</h3>
+                    <p>Balkonunuzu her mevsim kullanılabilir şık bir odaya dönüştürün.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="iletisim">
+        <div class="footer-grid">
+            <div class="footer-item">
+                <h3>BAŞARI PEN</h3>
+                <p>Seyhan, Adana'da cam balkon, çelik kapı ve yapı işlerinde kaliteli işçilik ve uygun fiyatın adresi.</p>
+            </div>
+            <div class="footer-item">
+                <h3>İLETİŞİM BİLGİLERİ</h3>
+                <p>📍 Dağlıoğlu Mah. Obalar Cad. No:283 <br>Seyhan / ADANA</p>
+                <p>📞 Telefon: 0533 070 00 92</p>
+                <p>💬 WhatsApp: 0533 070 00 92</p>
+            </div>
+            <div class="footer-item">
+                <h3>ÇALIŞMA SAATLERİ</h3>
+                <p>Hafta İçi: 08:00 - 19:00</p>
+                <p>Cumartesi: 08:00 - 19:00</p>
+                <p>Pazar: Kapalı</p>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 50px; border-top: 1px solid #1B263B; padding-top: 20px;">
+            <p style="font-size: 13px; color: #666;">© 2026 Başarı Pen & Yapı. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
